@@ -1,4 +1,4 @@
-# 🎧 Spotify User Behavior Data Analytics
+#  Spotify User Behavior Data Analytics
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" width="80"/>
@@ -6,21 +6,21 @@
 
 ---
 
-## 📊 Dashboard Preview
+##  Dashboard Preview
 <p align="center">
   <img src="spotify dashboard img.jpeg" alt="Spotify Dashboard" width="100%"/>
 </p>
 
 ---
 
-## 📌 File Details
+## File Details
 - **Filename:** `spotify_user_behavior_realistic_50000_rows.csv`
 - **Total Records:** ~50,000 user activity records
 - **Primary Keys:** `User_ID`, `Session_ID`
 
 ---
 
-## 📖 Data Dictionary
+##  Data Dictionary
 
 | Column Name | Description | Data Type |
 |------------|------------|----------|
@@ -38,15 +38,15 @@
 
 ---
 
-## 📊 Key Insights & Statistics
-- 🎵 Most users prefer **Pop, Hip-Hop, and Rock**
-- ⏱️ Average listening time: **~45–60 mins/session**
-- 💎 Premium users show **higher engagement**
-- 📱 Mobile dominates device usage
+##  Key Insights & Statistics
+-  Most users prefer **Pop, Hip-Hop, and Rock**
+-  Average listening time: **~45–60 mins/session**
+-  Premium users show **higher engagement**
+-  Mobile dominates device usage
 
 ---
 
-## 🔍 Analysis Suggestions
+##  Analysis Suggestions
 1. Compare **Free vs Premium engagement**
 2. Analyze **genre popularity trends**
 3. Study **skip rate behavior**
@@ -54,7 +54,7 @@
 
 ---
 
-## 🧹 Data Cleaning Notes
+##  Data Cleaning Notes
 - Remove null values from `Song_Name`, `Artist`
 - Drop duplicate `Session_ID`
 - Convert `Date` → datetime format
@@ -62,7 +62,7 @@
 
 ---
 
-## 👨‍💻 Developed By
+##  Developed By
 ### **Sufal Basak**
 
 ---
