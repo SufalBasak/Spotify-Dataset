@@ -6,10 +6,10 @@
 
 ---
 
-##  Dashboard Preview
+## Dashboard Preview
+
 <p align="center">
-  <img src="<img width="678" height="422" alt="image" src="https://github.com/user-attachments/assets/2ee68303-f9bf-488e-ab25-637ea1af0888" />
-" alt="Spotify Dashboard" width="100%"/>
+  <img src="https://github.com/user-attachments/assets/2ee68303-f9bf-488e-ab25-637ea1af0888" alt="Spotify Dashboard" width="100%" />
 </p>
 
 ---
