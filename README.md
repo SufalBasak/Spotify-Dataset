@@ -8,7 +8,7 @@
 
 ##  Dashboard Preview
 <p align="center">
-  <img src="spotify dashboard img.jpeg" alt="Spotify Dashboard" width="100%"/>
+  <img src="[spotify dashboard img.jpeg](http://127.0.0.1:5500/assets/spotify-dashboard.png)" alt="Spotify Dashboard" width="100%"/>
 </p>
 
 ---
